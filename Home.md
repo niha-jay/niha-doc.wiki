@@ -28,8 +28,4 @@ This organization(niha) is a collection of simple yet powerful libraries useful 
 |niha-thing-repo||
 |niha-thing-repo-java-sdk||
  
-### References 
-* IBM Watson
-* Thingworx
-* http://lelylan.github.io/ - http://www.lelylan.com/
-* 
+
