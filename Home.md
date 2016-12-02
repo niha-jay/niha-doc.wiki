@@ -22,6 +22,8 @@ This organization(niha) is a collection of simple yet powerful Microservices use
 |niha-amqp-spring|AMQP Spring library|
 |niha-amqp-android-sdk|Android AMQP sdk|
 |niha-rule-execution-engine|IoT rule execution engine|
+|niha-rule-repo|IoT persist rules|
+|niha-rule-repo-java-sdk|IoT persist rules|
 |niha-notification-sdk||
 |niha-android-notification-sdk||
 |niha-ios-notification-sdk||
