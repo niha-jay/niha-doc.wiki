@@ -25,6 +25,8 @@ This organization(niha) is a collection of simple yet powerful libraries useful 
 |niha-notification-sdk||
 |niha-android-notification-sdk||
 |niha-ios-notification-sdk||
+|niha-thing-repo||
+|niha-thing-repo-java-sdk||
  
 ### References 
 * IBM Watson
