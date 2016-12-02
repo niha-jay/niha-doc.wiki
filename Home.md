@@ -1,17 +1,17 @@
 ### Why and what is the motivation behind this?
 
-Primary motto is focusing on tech@core in IoT eco system, leveraging the powerful languages and open source projects build the efficient and powerful IoT platform solution!
+Primary motto is focusing on tech@core in IoT eco system, leveraging the powerful languages and open source projects build the efficient and powerful IoT solutions!
 
 This is nothing to do with the actual development/manufacturing of IoT devices rather we focus more on IoT technology at core :)
 
 ​ONE and ONLY focus in technology@core. It will be the ​collection of SDKs and libraries useful for any kind of IoT projects.
 
-This organization(niha) is a collection of simple yet powerful libraries useful for the IoT Eco system. To list a few very demanding need from the various audience
+This organization(niha) is a collection of simple yet powerful Microservices useful for the IoT Eco system. To list a few very demanding need from the various audience
 * Device to cloud communication
 * Mobile to IoT device communication
 * IoT rule execution 
 
-### Components
+### Microservices Components
 > In progress
 
 |Name|Purpose|
@@ -27,5 +27,12 @@ This organization(niha) is a collection of simple yet powerful libraries useful 
 |niha-ios-notification-sdk||
 |niha-thing-repo||
 |niha-thing-repo-java-sdk||
+|niha-oauth-sdk||
+|niha-subscription||
+|niha-device-dashboard||
+|niha-user-dashboard||
+|niha-data-snapshot-repo||
+|niha-data-snapshot-repo-java-sdk||
+
  
 
