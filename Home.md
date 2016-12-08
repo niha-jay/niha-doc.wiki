@@ -4,7 +4,7 @@ Primary motto is focusing on tech@core in IoT eco system, leveraging the powerfu
 
 This is nothing to do with the actual development/manufacturing of IoT devices rather we focus more on IoT technology at core :)
 
-​ONE and ONLY focus in technology@core. It will be the ​collection of SDKs and libraries useful for any kind of IoT projects.
+​ONE and ONLY focus is technology@core. It will be the ​collection of SDKs and libraries useful for any kind of IoT projects.
 
 This organization(niha) is a collection of simple yet powerful Microservices useful for the IoT Eco system. To list a few very demanding need from the various audience
 * Device to cloud communication
@@ -13,6 +13,26 @@ This organization(niha) is a collection of simple yet powerful Microservices use
 
 ### Microservices Components
 > In progress
+
+Components will fall under one of the categories
+* Security
+** OAuth
+** ACL
+* Mobile
+** Android
+** iOS
+* Messaging
+** MQTT
+** AMQP
+* Notification
+** Push notification
+* REST
+* Functional
+** Health
+** Home
+** Automobile
+** Government
+** Agriculture
 
 |Name|Purpose|
 |----|-------|
@@ -24,7 +44,6 @@ This organization(niha) is a collection of simple yet powerful Microservices use
 |niha-iot-rule-engine|IoT rule execution framework|
 |niha-notification-sdk||
 |niha-android-notification-sdk||
-|niha-ios-notification-sdk||
 |niha-thing-repo||
 |niha-thing-repo-java-sdk||
 |niha-oauth-sdk||
