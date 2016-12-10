@@ -54,6 +54,13 @@ Components will fall under one of the categories
 |niha-data-snapshot-repo||
 |niha-data-snapshot-repo-java-sdk||
 
+##### Project Dev guidelines
+* It could be Gradle
+* CI/CD - Travis
+* Junits
+* Integrations
+* Performance
+* Wiki - documentations
  
 ##### Dev process
 ![High level keywords](https://github.com/niha-jay/niha-doc/blob/master/dev_process.png)
