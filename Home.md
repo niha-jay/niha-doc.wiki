@@ -56,4 +56,4 @@ Components will fall under one of the categories
 
  
 ##### Dev process
-[High level keywords](https://github.com/niha-jay/niha-doc/blob/master/dev_process.png)
+![High level keywords](https://github.com/niha-jay/niha-doc/blob/master/dev_process.png)
