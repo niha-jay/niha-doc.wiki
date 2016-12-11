@@ -1,22 +1,23 @@
 ### Why and what is the motivation behind this?
 
-Primary motto is focusing on tech@core in IoT eco system, leveraging the powerful languages and open source projects build the efficient and powerful IoT solutions!
-
+Primary motto is focusing on tech@core in IoT solutioning, leveraging the powerful languages and open source projects build the efficient and powerful IoT solutions! In fact, these SDKs/libraries can be used in any backend development!
+ 
 This is nothing to do with the actual development/manufacturing of IoT devices rather we focus more on IoT technology at core :)
 
-​ONE and ONLY focus is technology@core. It will be the ​collection of SDKs and libraries useful for any kind of IoT projects.
+​ONE and ONLY focus is technology@core. It will be the ​collection of SDKs and libraries useful for any kind of IoT backend projects.
 
-This organization(niha) is a collection of simple yet powerful Microservices useful for the IoT Eco system. To list a few very demanding need from the various audience
+This organization (Niha) is a collection of simple yet powerful Microservices useful for the IoT backend projects. To list a few very demanding needs from the various audiences
 * Device to cloud communication
+* Mobile to cloud communication
 * Mobile to IoT device communication
-* IoT rule execution 
+* Push notifications - Cloud to mobile app consumer
 
 ### Microservices Components
 > In progress
 
 Components will fall under one of the categories
 * Security
-** OAuth
+**OAuth
 ** ACL
 * Mobile
 ** Android
@@ -44,7 +45,7 @@ Components will fall under one of the categories
 |niha-iot-rule-engine|IoT rule execution framework|
 |niha-notification-sdk||
 |niha-android-notification-sdk||
-|niha-iot-push-notification-sdk|Server side sdk, which is responsible for sending notifications|
+|niha-push-notification-sdk|Server side sdk, which is responsible for sending notifications|
 |niha-thing-repo||
 |niha-thing-repo-java-sdk||
 |niha-oauth-sdk||
