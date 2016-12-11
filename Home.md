@@ -1,6 +1,6 @@
 ### Why and what is the motivation behind this?
 
-Primary motto is focusing on tech@core in IoT solutioning, leveraging the powerful languages and open source projects build the efficient and powerful IoT solutions! In fact, these SDKs/libraries can be used in any backend development!
+Primary motto is focusing on tech@core and security in IoT solutioning, leveraging the powerful languages and open source projects build the efficient and powerful IoT solutions! In fact, these SDKs/libraries can be used in any backend development!
  
 This is nothing to do with the actual development/manufacturing of IoT devices rather we focus more on IoT technology at core :)
 
