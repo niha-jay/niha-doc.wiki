@@ -10,3 +10,5 @@ Part of the any spike, these might be useful but not mandatory to follow.
 * Check what license it is released under?
 * Please write the high level Wiki document with the Spike results, PoC and conclusion
 * 
+
+![Spike Guidelines](https://github.com/niha-jay/niha-doc/blob/master/Spike_guidelines.png)
