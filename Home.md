@@ -48,6 +48,7 @@ Components will fall under one of the categories
 |niha-push-notification-sdk|Server side sdk, which is responsible for sending notifications|
 |niha-thing-repo||
 |niha-thing-repo-java-sdk||
+|niha-auth-server||
 |niha-oauth-sdk||
 |niha-subscription||
 |niha-device-dashboard||
